@@ -1,0 +1,48 @@
+{
+  "name": "app_name",
+  "version": "0.5.0",
+  "author": "Jonathan Dyallo",
+  "main": "lib/app_name",
+  "dependencies": {
+    "@libsql/kysely-libsql": "^0.4.1",
+    "@sentry/bun": "^8.26.0",
+    "joi": "^17.13.3",
+    "kysely": "^0.28.3"
+  },
+  "description": "template for a bun project",
+  "imports": {
+    "#config": "./src/config.js",
+    "#db": "./src/db.js",
+    "#types": "./@types/index.d.ts"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "scripts": {
+    "build": "bun build ./src/index.js --compile --outfile lib/app_name",
+    "start": "bun lib/app_name",
+    "dev": "bun --watch ./src/index.js",
+    "test": "bun test --coverage",
+    "docs": "esdoc",
+    "lint": "eslint ./src/*.js",
+    "lint:fix": "eslint ./src/*.js --fix",
+    "format": "prettier --check ./src/*.js",
+    "format:fix": "prettier --write ./src/*.js",
+    "prepare": "husky",
+    "replace": "bash ./scripts/replace.sh"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^9.6.0",
+    "@types/bun": "^1.1.6",
+    "esdoc": "^1.1.0",
+    "esdoc-ecmascript-proposal-plugin": "^1.0.0",
+    "esdoc-standard-plugin": "^1.0.0",
+    "eslint": "9.x",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-security": "^3.0.1",
+    "eslint-plugin-sonarjs": "^1.0.3",
+    "globals": "^15.6.0",
+    "husky": "^9.0.11",
+    "prettier": "^3.3.2"
+  }
+}
